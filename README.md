@@ -79,6 +79,4 @@ Default model is `Qwen/Qwen1.5-1.8B-Chat`, chosen for a fast download and to fit
 - Add automatic pass/fail scoring for recall questions across test conversations
 - Wire up an API-based `generate()` (OpenAI/Anthropic) to test cost savings on hosted models
 
-## License
 
-MIT
